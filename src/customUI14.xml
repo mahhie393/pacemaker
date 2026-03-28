@@ -1,0 +1,25 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="OnLoad">
+  <ribbon>
+    <tabs>
+      <tab id="tPaceMaker" label="Pacemaker">
+        <group id="gAction" label="Action">
+          <button id="bSetup" label="Setup" imageMso="ShapesInsertGallery" size="large" onAction="OnActionSetup" />
+          <button id="bAdjust" label="Adjust" imageMso="Calculator" size="large" onAction="OnActionAdjust" />
+          <button id="bDelete" label="Delete" imageMso="Clear" size="large" onAction="OnActionDelete" />
+        </group>
+        <group id="gSetting" label="Setting">
+          <comboBox id="cbSlideStart" label="Start:" getText="GetSlideStart" onChange="OnChangeSlideStart" sizeString="Auto (First)">
+            <item id="iSlideStartAuto" label="Auto (First)" />
+          </comboBox>
+          <comboBox id="cSlideEnd" label="End:" getText="GetSlideEnd" onChange="OnChangeSlideEnd" sizeString="Auto (First)">
+            <item id="iSlideEndAuto" label="Auto (Last)" />
+          </comboBox>
+        </group>
+        <group id="gTime" label="Time">
+          <editBox id="ebTimeTotal" label="Total:" getText="GetTimeTotal" onChange="OnChangeTimeTotal" sizeString="Auto (First)" />
+          <editBox id="ebTimeSlide" label="Slide:" getText="GetTimeSlide" onChange="OnChangeTimeSlide" sizeString="Auto (First)" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
